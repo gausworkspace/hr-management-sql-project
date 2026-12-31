@@ -1,8 +1,3 @@
--- HR PROJECT: PostgreSQL version for pgAdmin
--- First create a database named hr in pgAdmin, then open Query Tool for that database.
--- This script creates the tables, inserts the sample data, creates the view,
--- and runs the 48 practice queries from the supplied MySQL document.
--- Note: DROP TABLE ... CASCADE removes existing objects with these names.
 
 DROP VIEW IF EXISTS emp_details_view CASCADE;
 DROP TABLE IF EXISTS job_history, employees, departments, jobs, locations, countries, regions CASCADE;
